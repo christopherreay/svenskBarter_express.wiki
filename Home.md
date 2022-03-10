@@ -1,0 +1,45 @@
+### The HTTP package
+* installed by default with Node
+  * provides (high speed, async) http request handling for node.js
+  * https://nodejs.org/api/http.html
+* #### What is it
+  * Absolute basic Web Server protocols
+  * Handles and provides tools for http request processing, and http response sending
+* #### How do I use it
+  * so the HTTP package deals with the HTTP layer, and provides a request and a response object for each incoming http request (on the configured port)
+  * to use express, pass a constructed express application to the factory function
+  * ```javascript
+    {
+      let expressApp = require(“express”)();
+      expressApp.set(“port”, 80);
+      let server = http.createServer(expressApp);
+      server.listen(port, "127.0.0.1");
+      server.on('error', onError_function);
+      server.on('listening', onListening_function);
+    }
+    ```
+The express package
+npm install --save express
+the Express node.js package provides basic tooling for building web server based applications
+https://www.npmjs.com/package/express-session
+What is it?
+Built in semantics for “routing”, which is just looking at the http request and choosing what to do
+A clear and simple “middle ware” specification which does two things
+provides a basic tooling on which to build “plugins”, e.g. express-session, or body compression or express-passport
+provides a place where an app developer can put arbitrary code
+Has built in widgets for using “templating languages” to produce html / css etc
+The express-session package
+npm install --save express-session
+express-session uses a cookie to uniquely identify a browser session or a browser device
+https://www.npmjs.com/package/express-session
+Session management, using cookies, is a fundamental tool used by most websites
+http only, secure cookies make it quite difficult for arbitrary code on the internet to sniff about, share or change cookie values
+a “session” is set up with some long unique cookie value
+Then the user is identified by that cookie. On each incoming request, express-session will load data from a database that applies to that session id (e.g. email address to send them a 2FA email)
+It is also possible to keep information in RAM about a session, depending on the scenario
+cookies can “last” for various amounts of time, including “until the browser window is closed
+Once the “session” is loaded, a “user” object is added to the request object being passed through the express middleware stack
+The express-passport package
+
+
+
