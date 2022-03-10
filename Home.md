@@ -22,7 +22,7 @@
     ```
 
 ### The express package
-* npm install --save express
+* `npm install --save express`
   * the Express node.js package provides basic tooling for building web server based applications
   * https://www.npmjs.com/package/express-session
 * #### What is it?
@@ -33,7 +33,7 @@
   * Has built in widgets for using “templating languages” to produce html / css etc
 
 ### The express-session package
-* npm install --save express-session
+* `npm install --save express-session`
   * express-session uses a cookie to uniquely identify a browser session or a browser device
   * https://www.npmjs.com/package/express-session
 * Session management, using cookies, is a fundamental tool used by most websites
