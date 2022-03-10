@@ -44,8 +44,16 @@ cookies can “last” for various amounts of time, including “until the brows
 
 ### The express-passport package
 * 
-* #### Auth0
+* #### Auth0 Passport Integration
   * https://www.passportjs.org/tutorials/auth0/
 
+### Auth0 Standalone Express Middleware
+  * Auth0 is a freemium product
+    * analysing the documentation of Auth0 is a good exercise in understanding how "open source" can be used as a funnel to make money. Unlike freemium games, freemium software tools hold valuable time saving or brand empowering tools behind a paywall.
+    * Auth0 documentation has improved markedly in the last 24 months. it used to be a minefield of half truths that created frustration in users, with the ever present "paid support" chat box on all the documentation pages.
+      * mongodb are probably the worst example I know, currently, of a "free tool" that is designed to be as difficult to use as possible without paying. Their database version upgrade procedure, is... mind boggling convoluted for non-paid users. Their support and documentation is... bare minimum
+  * Auth0 Express Middleware
+    * https://auth0.com/docs/quickstart/backend/nodejs/01-authorization
+    * this is a tutorial on how to build an Auth0 authenticated express application from scratch. Remember that this is designed to be a gateway into paying them money. You may well be able to learn more about the scenario, and do things for free. But maybe you wont. I use Auth0 for projects often. They provide the service they provide.
 
 
