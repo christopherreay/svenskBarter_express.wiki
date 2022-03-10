@@ -38,6 +38,7 @@
   * cookie setting `http only`, secure cookies make it quite difficult for arbitrary code on the internet to sniff about, share or change cookie values - the browser does not give javascript access to `http only` cookies
   * a “session” is set up with some long unique cookie value
   * Then the user is identified by that cookie. On each incoming request, express-session will load data from a database that applies to that session id (e.g. email address to send them a 2FA email)
+  * check out the chrome dev-tools `application` tab to see what is going on with cookies (and other data stored by a website on the users' machines)
   * It is also possible to keep information in RAM about a session, between requests, depending on the scenario
 cookies can “last” for various amounts of time, including “until the browser window is closed" which is called a `session-cookie`
   * Once the “session” is loaded, a “user” object is added to the request object being passed through the express middleware stack
