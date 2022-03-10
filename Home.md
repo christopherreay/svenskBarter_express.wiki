@@ -41,7 +41,11 @@
   * It is also possible to keep information in RAM about a session, between requests, depending on the scenario
 cookies can “last” for various amounts of time, including “until the browser window is closed" which is called a `session-cookie`
   * Once the “session” is loaded, a “user” object is added to the request object being passed through the express middleware stack
-The express-passport package
+
+### The express-passport package
+* 
+* #### Auth0
+  * https://www.passportjs.org/tutorials/auth0/
 
 
 
