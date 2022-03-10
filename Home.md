@@ -44,7 +44,8 @@ cookies can “last” for various amounts of time, including “until the brows
 
 ### The express-passport package
 * https://www.passportjs.org/concepts/authentication/
-  * 
+  * ![image](https://user-images.githubusercontent.com/239550/157678418-f1e767f9-776a-4510-8310-606642c776b9.png)
+
 express passport is
 * #### Auth0 Passport Integration
   * https://www.passportjs.org/tutorials/auth0/
