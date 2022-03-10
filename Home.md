@@ -15,7 +15,9 @@
       let server = http.createServer(expressApp);
       server.listen(port, "127.0.0.1");
       server.on('error', onError_function);
-      server.on('listening', onListening_function);
+      server.on('listening', () => { // code that runs once the app is listening, which is likely not much } );
+      // in general you will put code to respond to http requests into express router objects
+      https://expressjs.com/en/guide/routing.html
     }
     ```
 
