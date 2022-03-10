@@ -42,11 +42,18 @@
 cookies can “last” for various amounts of time, including “until the browser window is closed" which is called a `session-cookie`
   * Once the “session” is loaded, a “user” object is added to the request object being passed through the express middleware stack
 
-### The express-passport package
-* https://www.passportjs.org/concepts/authentication/
+### The passport.js package
+* `npm install --save passport`
+  * passport provides express style middleware, and is itself a middleware type container
+  * passport "strategies" plug in to `passport` inside `express` and provide a common framework for strategy implementation
+* #### concept
+  * https://www.passportjs.org/concepts/authentication/
   * ![image](https://user-images.githubusercontent.com/239550/157678418-f1e767f9-776a-4510-8310-606642c776b9.png)
+* #### strategies
+  * there are many many passport strategies for about every kind of log in you can think of
+  * https://www.passportjs.org/packages/
 
-express passport is
+
 * #### Auth0 Passport Integration
   * https://www.passportjs.org/tutorials/auth0/
 
