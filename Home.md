@@ -43,7 +43,9 @@ cookies can “last” for various amounts of time, including “until the brows
   * Once the “session” is loaded, a “user” object is added to the request object being passed through the express middleware stack
 
 ### The express-passport package
-* 
+* https://www.passportjs.org/concepts/authentication/
+  * 
+express passport is
 * #### Auth0 Passport Integration
   * https://www.passportjs.org/tutorials/auth0/
 
